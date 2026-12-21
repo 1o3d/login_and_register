@@ -1,0 +1,9 @@
+# Local databases, IDE files, and environment
+*.db
+db.sqlite3
+.idea/
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
